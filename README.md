@@ -6,8 +6,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.11.0-EE4C2C?logo=pytorch&logoColor=white)](window/README.md#training)
 [![CPU reproduction](https://img.shields.io/badge/Reproduce-CPU-087F78)](window/README.md)
 
-**Ruotong Wang**  
-Rutgers University, New Brunswick, NJ, USA
+
 
 **[Read the paper on alphaXiv](https://www.alphaxiv.org/abs/2612.ruaflow-streaming-llm-physical-ai)** · [Main findings](#where-to-teach-a-revision) · [Reproduction guide](#reproduce-the-results)
 
