@@ -1,5 +1,11 @@
 # RUAFlow: The Window of Revision in Post-Training Streaming LLMs for Physical AI
 
+[![CI](https://github.com/mikamikasuki/RUAFlow/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mikamikasuki/RUAFlow/actions/workflows/ci.yml)
+[![Paper on alphaXiv](https://img.shields.io/badge/alphaXiv-Paper-B31B1B)](https://www.alphaxiv.org/abs/2612.ruaflow-streaming-llm-physical-ai)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](.github/workflows/ci.yml)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.11.0-EE4C2C?logo=pytorch&logoColor=white)](window/README.md#training)
+[![CPU reproduction](https://img.shields.io/badge/Reproduce-CPU-087F78)](window/README.md)
+
 **Ruotong Wang**  
 Rutgers University, New Brunswick, NJ, USA
 
